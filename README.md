@@ -3,11 +3,12 @@
 
 10+ years of demand and supply planning across 35 countries. I design AI systems that take planning problems from pilot to production, with a human approving every decision that leaves the system.
 
-## Featured: hidden demand in planning parameters
-A planner enters 120 in the forecast; the system brakes it to 110. The rest is written into stock days, safety stock or lead time, which FVA never sees.
-- **What I built:** a SENSE sub-agent: FVA + a parameter-tracking layer + a 2-week impact check (justified / harmful verdict and its own quantity recommendation)
-- **Result:** on open retail data from 40 stores (Mendeley; sales, stock and prices real, parameter changes **simulated**), none of 184 increases sold extra units within 2 weeks; 160 units ≈ $7,275 tied up on the shelf
-- **Overview:** [sense-parameter-agent](https://github.com/samettbakar/sense-parameter-agent)
+## Featured: Decision Audit System
+Did the stock decision pay off? A planner enters 120 in the forecast; the system brakes it to 110. It records the change, but not whether the written reason is true or whether the change brought sales. The planner can also write the rest into another setting, such as safety stock or days of cover, where the forecast report doesn't show it.
+- **What I built:** my own independent project, a working prototype: it finds these increases, checks the written reason against meeting notes and emails with AI, follows each increase for two weeks and shows its profit or loss in dollars. A person makes the final decision.
+- **AI test:** on 56 cases written for the test, the AI model I chose was right in 55 on the first run; fixed rules without AI were right in 26
+- **Cost test:** on public data from 40 stores (sales, stock, cost and price real; 184 stock increases **added for the test**), none brought extra sales within two weeks; 112 never reached a store, and the 72 that did added 160 unsold units and tied up $7,275 at purchase cost
+- **Overview:** [decision-audit-system](https://github.com/samettbakar/decision-audit-system)
 
 ## Background
 - Demand planning, supply planning and S&OP/IBP at LC Waikiki, Brooks Brothers and Ecrou Group
