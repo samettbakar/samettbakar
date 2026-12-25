@@ -19,7 +19,7 @@ Did the stock decision pay off? A planner enters 120 in the forecast; the system
 - [supply-chain-case](https://github.com/samettbakar/supply-chain-case): anonymized womenswear planning case (pricing, assortment, MOQ, lead time, inventory risk)
 
 ## Portfolio
-- [Portfolio (EN)](https://samettbakar.github.io/assets/Samet_Bakar_Portfolio_Pro_EN.pdf) · [Portfolyo (TR)](https://samettbakar.github.io/assets/Samet_Bakar_Portfolio_Pro_TR.pdf) · [Kişisel Portfolyo (TR)](https://samettbakar.github.io/assets/Samet_Bakar_Portfolyo_TR.pdf)
+- [Portfolio (EN)](https://samettbakar.github.io/assets/Samet_Bakar_Portfolio_Pro_EN.pdf) · [Portfolyo (TR)](https://samettbakar.github.io/assets/Samet_Bakar_Portfolio_Pro_TR.pdf)
 
 ## Contact
 [Portfolio](https://samettbakar.github.io) · [LinkedIn](https://linkedin.com/in/sametbakar) · samettbakar@gmail.com
