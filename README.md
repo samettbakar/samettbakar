@@ -1,5 +1,5 @@
 # Samet Bakar
-**AI Solutions Architect | Supply Chain & S&OP | Pilot to Production**
+**Senior AI Engineer & AI Solutions Architect | AI Agents, LLM, RAG, Python**
 
 10+ years of demand and supply planning across 35 countries. I design AI systems that take planning problems from pilot to production, with a human approving every decision that leaves the system.
 
