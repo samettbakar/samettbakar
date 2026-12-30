@@ -1,25 +1,37 @@
 # Samet Bakar
 **Senior AI Engineer & AI Solutions Architect | AI Agents, LLM, RAG, Python**
 
-10+ years of demand and supply planning across 35 countries. I design AI systems that take planning problems from pilot to production, with a human approving every decision that leaves the system.
+I build LLM agents, RAG and automation and take them from the first requirement to live use. I start where AI will make money, measure it before release and leave the final decision to a person. Behind that are 10+ years in retail, where I made these decisions myself.
 
-## Featured: Decision Audit System
-Did the stock decision pay off? A planner enters 120 in the forecast; the system brakes it to 110. It records the change, but not whether the written reason is true or whether the change brought sales. The planner can also write the rest into another setting, such as safety stock or days of cover, where the forecast report doesn't show it.
-- **What I built:** my own independent project, a working prototype: it finds these increases, checks the written reason against meeting notes and emails with AI, follows each increase for two weeks and shows its profit or loss in dollars. A person makes the final decision.
-- **AI test:** on 56 cases written for the test, the AI model I chose was right in 55 on the first run; fixed rules without AI were right in 26
-- **Cost test:** on public data from 40 stores (sales, stock, cost and price real; 184 stock increases **added for the test**), none brought extra sales within two weeks; 112 never reached a store, and the 72 that did added 160 unsold units and tied up $7,275 at purchase cost
-- **Overview:** [decision-audit-system](https://github.com/samettbakar/decision-audit-system)
+## Live systems
+
+**Decision Audit System, fashion retail** · [live](https://samettbakar.github.io/decision-audit-system/) · [code](https://github.com/samettbakar/decision-audit-system)
+An AI agent checks the written reason behind a stock decision against meeting notes and emails, then shows its profit or loss. A person decides.
+- Right on 55 of 56 synthetic test decisions; fixed rules without AI got 26
+- The LLM only reads the evidence; fixed, zero-token rules give the verdict
+- 55% fewer tokens on long documents, at the same accuracy
+- Python, SQL, hybrid RAG, MCP, Gemini API, n8n, Docker, CI/CD. New version: pgvector, Langfuse, FastAPI
+
+**Decision Audit System, grocery** · [live](https://samettbakar.github.io/decision-audit-system-fmcg/) · [code](https://github.com/samettbakar/decision-audit-system-fmcg)
+Checks every supermarket order against what the store needed.
+- 39,469 real orders audited, 5,148 (13%) above need
+- 3.4% less average stock in simulation, with profit nearly unchanged
+
+## In use
+- **SENSE:** 6 agents share my daily work and an auditor agent checks every output. Built with Claude Code.
+- **Voice receptionist:** finds an open slot, books it once the caller confirms and emails a summary. Adapted to 4 lines of business. ElevenLabs, Zapier, MCP, TypeScript.
+- **Customer request triage:** sorts requests in two languages by topic and urgency in under 4 seconds. Make, Gemini.
+
+## Stack
+- **LLM and agents:** Gemini API, prompt engineering, tool calling, MCP, multi-agent
+- **RAG:** embeddings, vector search, BM25, RRF
+- **Automation:** n8n, Make, Zapier, ElevenLabs, webhooks
+- **Software and cloud:** Python, SQL, TypeScript, Docker, GitHub Actions, REST API, Firebase
+- **AI coding agents:** Claude Code, Codex, Cursor
+- **Evals and security:** LLM evaluation, LLM-as-judge, human-in-the-loop, OWASP Top 10
 
 ## Background
-- Demand planning, supply planning and S&OP/IBP at LC Waikiki, Brooks Brothers and Ecrou Group
-- Held weekly store-level forecasts within 95–105% of actual sales
-- SAP migration key user: requirements, master data mapping, interface testing, UAT, go-live
-
-## Case work
-- [supply-chain-case](https://github.com/samettbakar/supply-chain-case): anonymized womenswear planning case (pricing, assortment, MOQ, lead time, inventory risk)
-
-## Portfolio
-- [Portfolio (EN)](https://samettbakar.github.io/assets/Samet_Bakar_Portfolio_Pro_EN.pdf) · [Portfolyo (TR)](https://samettbakar.github.io/assets/Samet_Bakar_Portfolio_Pro_TR.pdf)
+Led the planning side of a 62-store retailer's first AI system through go-live, after planning roles at LC Waikiki and Brooks Brothers.
 
 ## Contact
-[Portfolio](https://samettbakar.github.io) · [LinkedIn](https://linkedin.com/in/sametbakar) · samettbakar@gmail.com
+[Website](https://samet-bakar.netlify.app) · [Portfolio](https://samettbakar.github.io) · [LinkedIn](https://linkedin.com/in/sametbakar) · samettbakar@gmail.com
