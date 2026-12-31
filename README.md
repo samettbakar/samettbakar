@@ -7,7 +7,8 @@ I build LLM agents, RAG and automation and take them from the first requirement 
 
 **Decision Audit System, fashion retail** · [live](https://samettbakar.github.io/decision-audit-system/) · [code](https://github.com/samettbakar/decision-audit-system)
 An AI agent checks the written reason behind a stock decision against meeting notes and emails, then shows its profit or loss. A person decides.
-- Right on 55 of 56 synthetic test decisions; fixed rules without AI got 26
+- Ran on 36 weeks of real sales and stock data from 40 stores
+- In a separate test, correctly told whether the reason for extra stock was sound in 55 of 56 cases; without AI it was 26
 - The LLM only reads the evidence; fixed, zero-token rules give the verdict
 - 55% fewer tokens on long documents, at the same accuracy
 - Python, SQL, hybrid RAG, MCP, Gemini API, n8n, Docker, CI/CD. New version: pgvector, Langfuse, FastAPI
